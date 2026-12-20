@@ -8,3 +8,8 @@ Learning:
 - Branch
 - Pull Request
 - Merge
+
+## My Goals
+
+- Learn software development
+- Build my first application
